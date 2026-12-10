@@ -93,7 +93,8 @@ services:
       - /etc/os-release:/etc/os-release:ro
       - ./config/glances:/glances/conf:ro
     environment:
-      - "GLANCES_OPT=-w"
+      - "GLANCES_OPT=-w -C /glances/conf/glances.conf"
+      - GLANCES_OUTPUTS__WEBUI_ALLOWED_HOSTS=localhost,127.0.0.1,monitoring,monitoring.${MY_DOMAIN}
       - DOCKER_HOST=tcp://socket-proxy:2375
       - TZ=America/Los_Angeles
   scrutiny:

@@ -109,8 +109,14 @@ are referenced as `{{HOMEPAGE_VAR_NAME}}` in the YAML. deploy.sh restarts
 
 ## Glances
 
-config/glances/glances.conf is mounted read-only as /glances/conf. deploy.sh
-restarts `monitoring` when it changes.
+config/glances/glances.conf is mounted read-only as /glances/conf and loaded
+explicitly. Glances listens on the container network; its allowed Host headers
+are configured from MY_DOMAIN in Compose. deploy.sh restarts `monitoring` when
+the config changes.
+
+**Do not merge the Glances 5 upgrade yet:** Homepage v2.9.1 does not support
+the Glances 5 network API. A Homepage release with Glances 5 support is needed,
+then all three Glances widgets must be changed to `version: 5`.
 
 ## Unpackerr
 

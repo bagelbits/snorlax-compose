@@ -31,7 +31,7 @@ services:
       retries: 3
       start_period: 60s
   tautulli:
-    image: linuxserver/tautulli:v2.19.2-ls256@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6
+    image: linuxserver/tautulli:426fc09b-ls1@sha256:95c89d8f542214bf50325deb4ac4349f194651e769c909197f64ecb34f4d8e0c
     container_name: tautulli
     logging: *logging
     networks:

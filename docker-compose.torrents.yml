@@ -102,7 +102,7 @@ services:
       retries: 3
       start_period: 60s
   bazarr:
-    image: linuxserver/bazarr:v1.6.2-ls376@sha256:0cefde35456b7091f6431186d125f70b979584f1761b88e06656384a8e53fada
+    image: linuxserver/bazarr:490e4ad5-ls49@sha256:6be957d62956317a0daa07f4c7da6db3fc4cd0b5de4e18a4e224397485449d5b
     container_name: bazarr
     logging: *logging
     networks:

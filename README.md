@@ -109,8 +109,10 @@ are referenced as `{{HOMEPAGE_VAR_NAME}}` in the YAML. deploy.sh restarts
 
 ## Glances
 
-config/glances/glances.conf is mounted read-only as /glances/conf. deploy.sh
-restarts `monitoring` when it changes.
+config/glances/glances.conf is mounted read-only as /glances/conf and loaded
+explicitly. Glances listens on the container network; its allowed Host headers
+are configured from MY_DOMAIN in Compose. deploy.sh restarts `monitoring` when
+the config changes.
 
 ## Unpackerr
 

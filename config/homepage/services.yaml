@@ -3,21 +3,21 @@
         icon: mdi-cpu-64-bit
         widget:
           type: glances
-          version: 4
+          version: 5
           url: http://monitoring:61208
           metric: cpu
     - Mem Usage:
         icon: mdi-memory
         widget:
           type: glances
-          version: 4
+          version: 5
           url: http://monitoring:61208
           metric: memory
     - Networking:
         icon: mdi-network-outline
         widget:
           type: glances
-          version: 4
+          version: 5
           url: http://monitoring:61208
           metric: network:eth0
     - Drive Health:

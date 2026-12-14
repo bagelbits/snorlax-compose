@@ -43,6 +43,14 @@
       "allowedVersions": "/^\\d+\\.\\d+\\.\\d+_v\\d+\\.\\d+\\.\\d+-ls\\d+$/"
     },
     {
+      "description": "Commit-hash tags like 490e4ad5-ls49 parse as a huge major version. Allow only semver tags.",
+      "matchPackageNames": [
+        "linuxserver/bazarr",
+        "linuxserver/tautulli"
+      ],
+      "allowedVersions": "/^v\\d+\\.\\d+\\.\\d+-ls\\d+$/"
+    },
+    {
       "matchUpdateTypes": [
         "pin",
         "digest",
